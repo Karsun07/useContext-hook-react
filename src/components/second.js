@@ -1,9 +1,9 @@
 import Third from "./third";
-function Second({name}){
+function Second(){
     return (
         <>
         <h1>This is second</h1>
-        <Third name={name}/>
+        <Third />
         </>
     )
 

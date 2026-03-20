@@ -7,7 +7,7 @@ function App(){
     return (
         <>
         <h2>Parent</h2>
-        <First name={name}/>
+        <First/>
         </>
     )
 
