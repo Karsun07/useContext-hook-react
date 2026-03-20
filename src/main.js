@@ -12,6 +12,7 @@ function App(){
         <h2>Parent</h2>
         <First/>
         </GlobalContext.Provider>
+        {/* GlobalContext.Provider will provide this info to the childrens of main only */}
         </>
     )
 
