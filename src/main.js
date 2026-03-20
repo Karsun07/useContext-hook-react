@@ -1,13 +1,17 @@
-import React, { useState } from "react";
+import React, { useState ,useContext} from "react";
 import ReactDOM from "react-dom/client";
-import First from "./components/first"
+import First from "./components/first";
+import GlobalContext from "./components/global";
 
 function App(){
     const [name,setName]=useState("Kartik");
+    const [count,setCount]=useState(0);
     return (
         <>
+        <GlobalContext.Provider value={{counts:count,setCounts:setCount}}>
         <h2>Parent</h2>
         <First/>
+        </GlobalContext.Provider>
         </>
     )
 
